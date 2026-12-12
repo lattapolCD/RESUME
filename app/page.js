@@ -6,24 +6,24 @@ const asset = (file) => `${base}/assets/${file}`;
 
 const projects = [
   {
-    title: "POSN Camp 1",
+    title: "POSN Computer Olympiad Camp 1 — Khon Kaen University",
     image: "476836866_1298582657914017_3977205665633875651_n.jpg",
     alt: "POSN",
-    text: "I joined POSN Camp at Khon Kaen University, where I gained experience in coding, programming, and teamwork.",
+    text: "Selected for the first-round POSN Computer Olympiad camp, completing intensive training in algorithms, competitive programming, and problem-solving alongside top students from the region.",
     links: [{ label: "View", href: asset("POSN.pdf") }],
   },
   {
-    title: "Activity Staff at FE Camp",
+    title: "Activity Staff — FE Camp",
     image: "Fest2025.jpg",
     alt: "FE Camp",
-    text: "I designed ice-breaking activities for high-school students joining the mock engineering exam event.",
+    text: "Designed and facilitated ice-breaking activities for high-school participants in a mock engineering entrance exam, helping them build confidence and connect quickly with peers and staff.",
     links: [],
   },
   {
     title: "Public Relations Staff — CEDT Sandbox Hackathon 2025",
     image: "sandbox.jpg",
     alt: "CEDT Sandbox",
-    text: "I interviewed participants and improved my soft skills and communication abilities through this event.",
+    text: "Interviewed hackathon teams and produced public-relations content that showcased their ideas, strengthening my communication, storytelling, and stakeholder-engagement skills.",
     links: [
       {
         label: "View",
@@ -35,22 +35,42 @@ const projects = [
     title: "Activity Staff — CP-Link",
     image: "CPlink.jpeg",
     alt: "CP Link",
-    text: "I helped design activities that encouraged participants to engage with speakers confidently.",
+    text: "Co-designed interactive sessions that encouraged participants to network and engage confidently with industry speakers.",
     links: [{ label: "View", href: asset("CertiCplink.jpg") }],
   },
   {
     title: "CP CUP 2025",
     image: "cpcup.jpg",
     alt: "CP Cup",
-    text: "I gained experience in business, technology, and using AI to improve business models while participating online.",
+    text: "Proposed \"AirTouch\" by Team Ingrent Box — an AI shopping assistant for retail super apps that turns customer preferences into personalized product recommendations, recipe-based shopping lists, and one-tap checkout.",
     links: [
       { label: "View", href: asset("cpcupproof.pdf") },
       { label: "Project", href: asset("Ingrent.pdf") },
     ],
   },
+  {
+    title: "Generation AI Hackathon by Jobthai — Team ยืดดดดด เปล่า",
+    image: "generation_AI_circled.jpg",
+    imagePosition: "center 85%", // ให้วงแดงชื่อทีมอยู่ในกรอบการ์ด
+    alt: "Generation AI",
+    text: "Shortlisted in the top 15 of 127 teams. Built a web application that uses generative AI to assess users' skills and deliver personalized guidance for improvement.",
+    links: [
+      { label: "View", href: "https://canva.link/kga5iws5zleyrhp" },
+    ],
+  },
+  {
+    title: "Chula LegalTech 2026 — Team ที่ 1 (ในใจ)",
+    image: "ChulaLegalTech_circled.jpg",
+    imagePosition: "center 30%",
+    alt: "ChulaLegalTech",
+    text: "Selected as one of 12 qualified teams. Developed a child-safety solution that detects signs of online sexual exploitation and alerts parents early, combining technology with legal protection for minors.",
+    links: [
+      { label: "View", href: "https://canva.link/4eyyitrzvnpmzs8" },
+    ],
+  },
 ];
 
-const skills = ["Python", "C++", "HTML", "CSS", "JavaScript", "Microsoft Excel"];
+const skills = ["Python", "C++", "HTML", "CSS", "JavaScript", "Microsoft Excel","SQL","Data Science","Data Visualization"];
 
 const navItems = [
   ["about", "About"],
@@ -129,7 +149,11 @@ export default function Home() {
           <div className="projects-grid">
             {projects.map((p) => (
               <article key={p.title} className="project-card">
-                <img src={asset(p.image)} alt={p.alt} />
+                <img
+                  src={asset(p.image)}
+                  alt={p.alt}
+                  style={p.imagePosition ? { objectPosition: p.imagePosition } : undefined}
+                />
                 <div className="project-body">
                   <h3>{p.title}</h3>
                   <p>{p.text}</p>
@@ -178,8 +202,8 @@ export default function Home() {
             </li>
             <li>
               GitHub:{" "}
-              <a href="https://github.com/thisisrealcd/RESUME" target="_blank" rel="noopener">
-                github.com/thisisrealcd/RESUME
+              <a href="https://github.com/lattapolCD" target="_blank" rel="noopener">
+                github.com/lattapolCD
               </a>
             </li>
           </ul>
