@@ -55,7 +55,7 @@ const projects = [
     alt: "Generation AI",
     text: "Shortlisted in the top 15 of 127 teams. Built a web application that uses generative AI to assess users' skills and deliver personalized guidance for improvement.",
     links: [
-      { label: "View", href: "https://canva.link/kga5iws5zleyrhp" },
+      { label: "Project", href: "https://canva.link/kga5iws5zleyrhp" },
     ],
   },
   {
@@ -65,8 +65,19 @@ const projects = [
     alt: "ChulaLegalTech",
     text: "Selected as one of 12 qualified teams. Developed a child-safety solution that detects signs of online sexual exploitation and alerts parents early, combining technology with legal protection for minors.",
     links: [
-      { label: "View", href: "https://canva.link/4eyyitrzvnpmzs8" },
+      { label: "Project", href: "https://canva.link/4eyyitrzvnpmzs8" },
     ],
+  },
+    {
+    title: "Cu-bizthania 2026 — Team ที่ 1 (ในใจ)",
+    image: "bizthania.jpg",
+    imagePosition: "center 30%",
+    alt: "Cu-bizthania",
+    text: "Co-developed MatchHaz, an AI-assisted marketplace that helps factories choose licensed hazardous-waste processors with confidence. It verifies waste codes from lab results, compares quotes alongside risk, and keeps a source-backed evidence trail for every batch. The business model is designed to stay neutral, in a Thai market worth 15–30 billion baht a year.",
+    links: [
+      { label: "View", href: asset("MatchHaz นายแน่มาก.pdf") },
+      { label: "Project", href: "https://canva.link/hnadp8vwlloq0gt" },
+    ]
   },
 ];
 
