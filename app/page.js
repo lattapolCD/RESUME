@@ -115,7 +115,7 @@ export default function Home() {
             <div className="hero-text">
               <p className="eyebrow">Computer Engineering · Chulalongkorn University</p>
               <h1>Lattapol Premprasopchok</h1>
-              <p>Hello! I&apos;m a first-year Computer Engineering student.</p>
+              <p>Hello! I&apos;m a second-year Computer Engineering student.</p>
               <div className="cta">
                 <a href="#projects" className="btn btn-accent">
                   View my projects
