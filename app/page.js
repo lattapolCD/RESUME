@@ -69,7 +69,7 @@ const projects = [
     ],
   },
     {
-    title: "Cu-bizthania 2026 — Team ที่ 1 (ในใจ)",
+    title: "Cu-bizthania 2026 — Team MatchHaz นายแน่มาก",
     image: "bizthania.jpg",
     imagePosition: "center 30%",
     alt: "Cu-bizthania",
